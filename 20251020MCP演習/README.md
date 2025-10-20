@@ -25,13 +25,13 @@ npm run build
 Use this one-liner (replace with your real values):
 
 ```bash
-claude mcp add "Search MCP" -s user -e SEARCH_MCP_API_KEY="BSA-your-real-key" -- npx search-mcp
+claude mcp add "Search-MCP" -s user -e SEARCH_MCP_API_KEY="BSA-your-real-key" -- npx search-mcp
 ```
 
 To remove:
 
 ```bash
-claude mcp remove "Search MCP"
+claude mcp remove "Search-MCP"
 ```
 
 ## Setup: Cursor
