@@ -1,11 +1,11 @@
 {
-  "name": "search-mcp",
+  "name": "@keitaro_aigc/search-mcp",
   "version": "1.0.0",
   "description": "MCP server for Brave Search API integration",
   "main": "./build/index.js",
   "type": "module",
   "bin": {
-    "search-mcp": "./build/index.js"
+    "search-mcp": "build/index.js"
   },
   "files": [
     "build"
